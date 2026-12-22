@@ -1,0 +1,19 @@
+{
+  "source": "NASA Exoplanet Archive",
+  "table": "pscomppars",
+  "doi": "10.26133/NEA13",
+  "accessed_at": "2026-12-14T16:24:28.828313Z",
+  "query": "select pl_name,pl_radj from pscomppars order by pl_name",
+  "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_radj+from+pscomppars+order+by+pl_name&format=csv",
+  "filename": "exoplanet_radius_2026-12-14.csv",
+  "columns": [
+    "pl_name",
+    "pl_radj"
+  ],
+  "row_count": 6477,
+  "nonmissing_counts": {
+    "pl_name": 6477,
+    "pl_radj": 6427
+  },
+  "sha256": "ad7752757347121f6354139775f08a98a2536ec4b88eea25f3c8bcbcfb089f10"
+}

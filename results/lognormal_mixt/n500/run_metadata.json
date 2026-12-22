@@ -1,0 +1,172 @@
+{
+  "analysis_elapsed_seconds": 587.181174459,
+  "completed_at": "2026-12-16T04:41:23.543695Z",
+  "data_generation": {
+    "distribution": "shifted_lognormal_mixture",
+    "log_means": [
+      0.5,
+      1.1,
+      2.6
+    ],
+    "log_standard_deviations": [
+      0.2,
+      0.3,
+      0.2
+    ],
+    "mixture_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "n_components": 3,
+    "shifts": [
+      0.4,
+      1.2,
+      2.4
+    ]
+  },
+  "dataset": "lognormal_mixt",
+  "estimator_settings": {
+    "gm": {
+      "n_init": 10
+    }
+  },
+  "evaluation_interval": [
+    0.0,
+    30.0
+  ],
+  "fit_outcomes": {
+    "gm": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "kde": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "lc": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "nlc": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "tv": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    }
+  },
+  "methods": [
+    "nlc",
+    "lc",
+    "tv",
+    "kde",
+    "gm"
+  ],
+  "n_evals": 10000,
+  "n_folds": 10,
+  "n_jobs": -1,
+  "n_reps": 50,
+  "n_samples": 500,
+  "parameter_grid": {
+    "sha256": "7b04716bd3c17a3f279dd25e653ee2a2fc08b61a3b7f7ea28a1477a352caac92",
+    "values": {
+      "gm": {
+        "n_components": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "kde": {
+        "bandwidth": [
+          0.1,
+          0.1291549665014884,
+          0.16681005372000587,
+          0.21544346900318834,
+          0.2782559402207124,
+          0.35938136638046275,
+          0.46415888336127786,
+          0.5994842503189409,
+          0.774263682681127,
+          1.0
+        ],
+        "kernel": [
+          "gaussian",
+          "epanechnikov",
+          "exponential"
+        ]
+      },
+      "lc": {
+        "V": [
+          0.0
+        ]
+      },
+      "nlc": {
+        "V": [
+          1.0,
+          1.2742749857031337,
+          1.6237767391887217,
+          2.0691380811147897,
+          2.636650898730358,
+          3.3598182862837818,
+          4.281332398719393,
+          5.455594781168519,
+          6.951927961775605,
+          8.858667904100825,
+          11.28837891684689,
+          14.38449888287663,
+          18.329807108324356,
+          23.357214690901213,
+          29.76351441631318,
+          37.926901907322495,
+          48.32930238571752,
+          61.584821106602604,
+          78.47599703514611,
+          100.0
+        ]
+      },
+      "tv": {
+        "V": [
+          1.0,
+          1.2742749857031337,
+          1.6237767391887217,
+          2.0691380811147897,
+          2.636650898730358,
+          3.3598182862837818,
+          4.281332398719393,
+          5.455594781168519,
+          6.951927961775605,
+          8.858667904100825,
+          11.28837891684689,
+          14.38449888287663,
+          18.329807108324356,
+          23.357214690901213,
+          29.76351441631318,
+          37.926901907322495,
+          48.32930238571752,
+          61.584821106602604,
+          78.47599703514611,
+          100.0
+        ]
+      }
+    }
+  },
+  "random_seed": 910,
+  "repetition_seed_rule": "random_seed + rep_idx",
+  "result_file_sha256": {
+    "best_cv_scores.csv": "72903e2378662af454f163a8b9b6891a5e7b1f0b158a75319b5b5f516694234c",
+    "cv_avg_in_supp_ratios.csv": "495d8cb85a07a7f51e2740935fde40fa01d47be7a15b752dc9d0c925b5137f43",
+    "gm_best_params.csv": "17fc4ec848b34aefacd7a55f6af08348cc8d81d8fc1aab4419dee5828b033b3f",
+    "kde_best_params.csv": "37b1f4c7a3801e4361d9a87a73d9ea12cc5a3887d6ba8d3ab4e860572126b5ae",
+    "lc_best_params.csv": "eec0f72cffbf6522c2de91e227b6828dc88fa2e5d7ed053d1a1dff2fb343c2b3",
+    "nlc_best_params.csv": "d02d553669c92c9843258746766df783b4954fc95681fa834e06a8de65c2e8b7",
+    "parameter_grid.json": "830c8f3155a8aa711ef7fa8e45ff3cbde93d69d7d677e4d9bc8cd005e976d6a4",
+    "squared_hellinger_distances.csv": "0359d5ca2420f3490d8f3c6b27ca53de5f82804ce5f5817683a4cf5e64f66984",
+    "tv_best_params.csv": "ceca5e1d44d906de9bc260a5edc6511780a65469113816751eb712d4c8c5763e"
+  },
+  "squared_hellinger_integration_rule": "riemann_sum",
+  "started_at": "2026-12-16T04:31:36.361176Z"
+}

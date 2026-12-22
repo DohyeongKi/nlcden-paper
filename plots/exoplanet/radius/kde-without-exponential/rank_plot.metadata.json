@@ -1,0 +1,197 @@
+{
+  "analysis_scale": "log10(R_p/R_J)",
+  "data": {
+    "doi": "10.26133/NEA13",
+    "filename": "exoplanet_radius_2026-12-14.csv",
+    "n_observations": 6427,
+    "sha256": "ad7752757347121f6354139775f08a98a2536ec4b88eea25f3c8bcbcfb089f10",
+    "snapshot_row_count": 6477,
+    "source": "NASA Exoplanet Archive",
+    "source_accessed_at": "2026-12-14T16:24:28.828313Z"
+  },
+  "dataset": "exoplanet",
+  "figure": {
+    "figure_size_inches": [
+      2.5,
+      2.5
+    ],
+    "filename": "rank_plot.pdf",
+    "font_size": 8,
+    "legend_location": "lower right",
+    "x_ticks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "methods": [
+    "nlc",
+    "tv",
+    "gm",
+    "lc",
+    "kde"
+  ],
+  "parameter_grid": {
+    "sha256": "5663c3b8b09ca59cdea40f4d22f76ce75b66f42f64462c1b9e5b581931655685",
+    "tag": "kde-without-exponential",
+    "values": {
+      "gm": {
+        "n_components": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "kde": {
+        "bandwidth": [
+          0.01,
+          0.01291549665014884,
+          0.016681005372000592,
+          0.021544346900318832,
+          0.027825594022071243,
+          0.03593813663804628,
+          0.046415888336127774,
+          0.05994842503189409,
+          0.0774263682681127,
+          0.1
+        ],
+        "kernel": [
+          "gaussian",
+          "epanechnikov"
+        ]
+      },
+      "lc": {
+        "V": [
+          0.0
+        ]
+      },
+      "nlc": {
+        "V": [
+          10.0,
+          12.742749857031335,
+          16.237767391887218,
+          20.6913808111479,
+          26.366508987303583,
+          33.59818286283781,
+          42.81332398719393,
+          54.5559478116852,
+          69.51927961775606,
+          88.58667904100822,
+          112.88378916846884,
+          143.8449888287663,
+          183.29807108324357,
+          233.57214690901213,
+          297.63514416313194,
+          379.26901907322497,
+          483.2930238571752,
+          615.8482110660261,
+          784.7599703514607,
+          1000.0
+        ]
+      },
+      "tv": {
+        "V": [
+          10.0,
+          12.742749857031335,
+          16.237767391887218,
+          20.6913808111479,
+          26.366508987303583,
+          33.59818286283781,
+          42.81332398719393,
+          54.5559478116852,
+          69.51927961775606,
+          88.58667904100822,
+          112.88378916846884,
+          143.8449888287663,
+          183.29807108324357,
+          233.57214690901213,
+          297.63514416313194,
+          379.26901907322497,
+          483.2930238571752,
+          615.8482110660261,
+          784.7599703514607,
+          1000.0
+        ]
+      }
+    }
+  },
+  "ranking": {
+    "higher_score_is_better": true,
+    "methods": [
+      "nlc",
+      "tv",
+      "gm",
+      "lc",
+      "kde"
+    ],
+    "missing_score_policy": "bottom",
+    "tie_method": "average"
+  },
+  "repeated_experiment": {
+    "estimator_settings": {
+      "gm": {
+        "n_init": 10
+      }
+    },
+    "fit_outcomes": {
+      "gm": {
+        "failed_repetitions": 0,
+        "successful_repetitions": 50
+      },
+      "kde": {
+        "failed_repetitions": 0,
+        "successful_repetitions": 50
+      },
+      "lc": {
+        "failed_repetitions": 0,
+        "successful_repetitions": 50
+      },
+      "nlc": {
+        "failed_repetitions": 0,
+        "successful_repetitions": 50
+      },
+      "tv": {
+        "failed_repetitions": 0,
+        "successful_repetitions": 50
+      }
+    },
+    "methods": [
+      "nlc",
+      "lc",
+      "tv",
+      "kde",
+      "gm"
+    ],
+    "n_folds": 10,
+    "n_reps": 50,
+    "random_seed": 910,
+    "repetition_seed_rule": "random_seed + rep_idx",
+    "test_ratio": 0.2
+  },
+  "source_column": "pl_radj",
+  "source_results": {
+    "directory": "results/exoplanet/radius/kde-without-exponential",
+    "parameter_grid": {
+      "filename": "parameter_grid.json",
+      "sha256": "7cd5e1b5634544db97482a101fa8d197d034c419753516c6224b5f6fbfd0f43f"
+    },
+    "run_metadata": {
+      "filename": "run_metadata.json",
+      "sha256": "350508e5e30492ce0ebdac84697855ff6172280763cbde6c0996bebd553b39c7"
+    },
+    "test_scores": {
+      "filename": "test_scores.csv",
+      "sha256": "757ef459b22247c4261ef2781ee94b6d8ef1476ea2d78ae1b67173b9d79fe72b"
+    }
+  },
+  "transform": "log10",
+  "variable": "radius"
+}

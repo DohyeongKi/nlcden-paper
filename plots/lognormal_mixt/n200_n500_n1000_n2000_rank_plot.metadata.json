@@ -1,0 +1,391 @@
+{
+  "data_generation": {
+    "distribution": "shifted_lognormal_mixture",
+    "log_means": [
+      0.5,
+      1.1,
+      2.6
+    ],
+    "log_standard_deviations": [
+      0.2,
+      0.3,
+      0.2
+    ],
+    "mixture_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "n_components": 3,
+    "shifts": [
+      0.4,
+      1.2,
+      2.4
+    ]
+  },
+  "dataset": "lognormal_mixt",
+  "figure": {
+    "figure_size_inches": [
+      4.0,
+      4.0
+    ],
+    "filename": "n200_n500_n1000_n2000_rank_plot.pdf",
+    "font_size": 8,
+    "layout": [
+      2,
+      2
+    ],
+    "legend_bbox_to_anchor": [
+      0.5,
+      0.0
+    ],
+    "legend_frame_on": false,
+    "legend_location": "lower center",
+    "legend_n_columns": 5,
+    "panel_labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "panel_sample_sizes": [
+      200,
+      500,
+      1000,
+      2000
+    ],
+    "shared_x_axis": true,
+    "shared_y_axis": true,
+    "tight_layout_rect": [
+      0.0,
+      0.03,
+      1.0,
+      1.0
+    ],
+    "x_ticks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "methods": [
+    "nlc",
+    "tv",
+    "gm",
+    "lc",
+    "kde"
+  ],
+  "parameter_grid": {
+    "sha256": "7b04716bd3c17a3f279dd25e653ee2a2fc08b61a3b7f7ea28a1477a352caac92",
+    "values": {
+      "gm": {
+        "n_components": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "kde": {
+        "bandwidth": [
+          0.1,
+          0.1291549665014884,
+          0.16681005372000587,
+          0.21544346900318834,
+          0.2782559402207124,
+          0.35938136638046275,
+          0.46415888336127786,
+          0.5994842503189409,
+          0.774263682681127,
+          1.0
+        ],
+        "kernel": [
+          "gaussian",
+          "epanechnikov",
+          "exponential"
+        ]
+      },
+      "lc": {
+        "V": [
+          0.0
+        ]
+      },
+      "nlc": {
+        "V": [
+          1.0,
+          1.2742749857031337,
+          1.6237767391887217,
+          2.0691380811147897,
+          2.636650898730358,
+          3.3598182862837818,
+          4.281332398719393,
+          5.455594781168519,
+          6.951927961775605,
+          8.858667904100825,
+          11.28837891684689,
+          14.38449888287663,
+          18.329807108324356,
+          23.357214690901213,
+          29.76351441631318,
+          37.926901907322495,
+          48.32930238571752,
+          61.584821106602604,
+          78.47599703514611,
+          100.0
+        ]
+      },
+      "tv": {
+        "V": [
+          1.0,
+          1.2742749857031337,
+          1.6237767391887217,
+          2.0691380811147897,
+          2.636650898730358,
+          3.3598182862837818,
+          4.281332398719393,
+          5.455594781168519,
+          6.951927961775605,
+          8.858667904100825,
+          11.28837891684689,
+          14.38449888287663,
+          18.329807108324356,
+          23.357214690901213,
+          29.76351441631318,
+          37.926901907322495,
+          48.32930238571752,
+          61.584821106602604,
+          78.47599703514611,
+          100.0
+        ]
+      }
+    }
+  },
+  "ranking": {
+    "lower_value_is_better": true,
+    "methods": [
+      "nlc",
+      "tv",
+      "gm",
+      "lc",
+      "kde"
+    ],
+    "metric": "squared_hellinger_distance",
+    "missing_value_policy": "bottom",
+    "scope": "within_repetition_and_sample_size",
+    "summary": "empirical_cdf",
+    "tie_method": "average"
+  },
+  "repeated_experiments": {
+    "estimator_settings": {
+      "gm": {
+        "n_init": 10
+      }
+    },
+    "evaluation_interval": [
+      0.0,
+      30.0
+    ],
+    "n_evals": 10000,
+    "n_folds": 10,
+    "n_reps": 50,
+    "random_seed": 910,
+    "repetition_seed_rule": "random_seed + rep_idx",
+    "runs": [
+      {
+        "cv_average_in_support_ratio": 0.9892000000000002,
+        "fit_outcomes": {
+          "gm": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "kde": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "lc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "nlc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "tv": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          }
+        },
+        "n_samples": 200
+      },
+      {
+        "cv_average_in_support_ratio": 0.9955200000000001,
+        "fit_outcomes": {
+          "gm": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "kde": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "lc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "nlc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "tv": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          }
+        },
+        "n_samples": 500
+      },
+      {
+        "cv_average_in_support_ratio": 0.99786,
+        "fit_outcomes": {
+          "gm": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "kde": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "lc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "nlc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "tv": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          }
+        },
+        "n_samples": 1000
+      },
+      {
+        "cv_average_in_support_ratio": 0.9989100000000001,
+        "fit_outcomes": {
+          "gm": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "kde": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "lc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "nlc": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          },
+          "tv": {
+            "failed_repetitions": 0,
+            "successful_repetitions": 50
+          }
+        },
+        "n_samples": 2000
+      }
+    ],
+    "squared_hellinger_integration_rule": "riemann_sum"
+  },
+  "sample_sizes": [
+    200,
+    500,
+    1000,
+    2000
+  ],
+  "source_results": [
+    {
+      "cv_average_in_support_ratios": {
+        "filename": "cv_avg_in_supp_ratios.csv",
+        "sha256": "887bad9176bb1b8c4271f9733bb55b1aa2342129974b76b4fa99313315e7ee9f"
+      },
+      "directory": "results/lognormal_mixt/n200",
+      "n_samples": 200,
+      "parameter_grid": {
+        "filename": "parameter_grid.json",
+        "sha256": "830c8f3155a8aa711ef7fa8e45ff3cbde93d69d7d677e4d9bc8cd005e976d6a4"
+      },
+      "run_metadata": {
+        "filename": "run_metadata.json",
+        "sha256": "5d2f54aee36055a6b006bc65b0addb42ee94f669b0deaa4b430e3a6f57bc0b3f"
+      },
+      "squared_hellinger_distances": {
+        "filename": "squared_hellinger_distances.csv",
+        "sha256": "536ef3ea8373f5dba4205a62f57970e945056128a8d21414a9e0e509a75ba6d0"
+      }
+    },
+    {
+      "cv_average_in_support_ratios": {
+        "filename": "cv_avg_in_supp_ratios.csv",
+        "sha256": "495d8cb85a07a7f51e2740935fde40fa01d47be7a15b752dc9d0c925b5137f43"
+      },
+      "directory": "results/lognormal_mixt/n500",
+      "n_samples": 500,
+      "parameter_grid": {
+        "filename": "parameter_grid.json",
+        "sha256": "830c8f3155a8aa711ef7fa8e45ff3cbde93d69d7d677e4d9bc8cd005e976d6a4"
+      },
+      "run_metadata": {
+        "filename": "run_metadata.json",
+        "sha256": "6c314bf57581a545c6ab55f064d475238b4d1f2f534db8d7019773f6d40c3f90"
+      },
+      "squared_hellinger_distances": {
+        "filename": "squared_hellinger_distances.csv",
+        "sha256": "0359d5ca2420f3490d8f3c6b27ca53de5f82804ce5f5817683a4cf5e64f66984"
+      }
+    },
+    {
+      "cv_average_in_support_ratios": {
+        "filename": "cv_avg_in_supp_ratios.csv",
+        "sha256": "972fd2b601ade07614254944677cff27ada09afbb6cfec94ad4e52140fb5b286"
+      },
+      "directory": "results/lognormal_mixt/n1000",
+      "n_samples": 1000,
+      "parameter_grid": {
+        "filename": "parameter_grid.json",
+        "sha256": "830c8f3155a8aa711ef7fa8e45ff3cbde93d69d7d677e4d9bc8cd005e976d6a4"
+      },
+      "run_metadata": {
+        "filename": "run_metadata.json",
+        "sha256": "986ed1c305bf1db2bf835ff9157fa3ee63854677022a9e0afa45c07fc94da378"
+      },
+      "squared_hellinger_distances": {
+        "filename": "squared_hellinger_distances.csv",
+        "sha256": "41d15599285dcffea06b406f639813fdea231b128f66e33e89cc8a0176b55819"
+      }
+    },
+    {
+      "cv_average_in_support_ratios": {
+        "filename": "cv_avg_in_supp_ratios.csv",
+        "sha256": "cd73639de5b3c3f726c1cb2c8d99eb9aab90efad4166332ab5c30cc6a6a3e0ab"
+      },
+      "directory": "results/lognormal_mixt/n2000",
+      "n_samples": 2000,
+      "parameter_grid": {
+        "filename": "parameter_grid.json",
+        "sha256": "830c8f3155a8aa711ef7fa8e45ff3cbde93d69d7d677e4d9bc8cd005e976d6a4"
+      },
+      "run_metadata": {
+        "filename": "run_metadata.json",
+        "sha256": "898492c2c902e43f84f484ecf43967addac4e05a93630ca67ab2ff5a9d095ff5"
+      },
+      "squared_hellinger_distances": {
+        "filename": "squared_hellinger_distances.csv",
+        "sha256": "33778996c8cb0a4cd4f1134c28f3b7329b349a9ad5ee653a44bffa50ea7799d5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "analysis_elapsed_seconds": 1633.163519875,
+  "analysis_scale": "log10(R_p/R_J)",
+  "completed_at": "2026-12-16T06:08:41.565628Z",
+  "data_snapshot": "exoplanet_radius_2026-12-14.csv",
+  "data_snapshot_row_count": 6477,
+  "data_snapshot_sha256": "ad7752757347121f6354139775f08a98a2536ec4b88eea25f3c8bcbcfb089f10",
+  "data_source": "NASA Exoplanet Archive",
+  "data_source_accessed_at": "2026-12-14T16:24:28.828313Z",
+  "data_source_doi": "10.26133/NEA13",
+  "dataset": "exoplanet",
+  "estimator_settings": {
+    "gm": {
+      "n_init": 10
+    }
+  },
+  "fit_outcomes": {
+    "gm": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "kde": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "lc": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "nlc": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    },
+    "tv": {
+      "failed_repetitions": 0,
+      "successful_repetitions": 50
+    }
+  },
+  "methods": [
+    "nlc",
+    "lc",
+    "tv",
+    "kde",
+    "gm"
+  ],
+  "n_folds": 10,
+  "n_jobs": -1,
+  "n_observations": 6427,
+  "n_reps": 50,
+  "parameter_grid": {
+    "sha256": "5663c3b8b09ca59cdea40f4d22f76ce75b66f42f64462c1b9e5b581931655685",
+    "tag": "kde-without-exponential",
+    "values": {
+      "gm": {
+        "n_components": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "kde": {
+        "bandwidth": [
+          0.01,
+          0.01291549665014884,
+          0.016681005372000592,
+          0.021544346900318832,
+          0.027825594022071243,
+          0.03593813663804628,
+          0.046415888336127774,
+          0.05994842503189409,
+          0.0774263682681127,
+          0.1
+        ],
+        "kernel": [
+          "gaussian",
+          "epanechnikov"
+        ]
+      },
+      "lc": {
+        "V": [
+          0.0
+        ]
+      },
+      "nlc": {
+        "V": [
+          10.0,
+          12.742749857031335,
+          16.237767391887218,
+          20.6913808111479,
+          26.366508987303583,
+          33.59818286283781,
+          42.81332398719393,
+          54.5559478116852,
+          69.51927961775606,
+          88.58667904100822,
+          112.88378916846884,
+          143.8449888287663,
+          183.29807108324357,
+          233.57214690901213,
+          297.63514416313194,
+          379.26901907322497,
+          483.2930238571752,
+          615.8482110660261,
+          784.7599703514607,
+          1000.0
+        ]
+      },
+      "tv": {
+        "V": [
+          10.0,
+          12.742749857031335,
+          16.237767391887218,
+          20.6913808111479,
+          26.366508987303583,
+          33.59818286283781,
+          42.81332398719393,
+          54.5559478116852,
+          69.51927961775606,
+          88.58667904100822,
+          112.88378916846884,
+          143.8449888287663,
+          183.29807108324357,
+          233.57214690901213,
+          297.63514416313194,
+          379.26901907322497,
+          483.2930238571752,
+          615.8482110660261,
+          784.7599703514607,
+          1000.0
+        ]
+      }
+    }
+  },
+  "random_seed": 910,
+  "repetition_seed_rule": "random_seed + rep_idx",
+  "result_file_sha256": {
+    "best_cv_scores.csv": "26e2c3bad1b087d1e6fc5fb4eb41379c2bd2ae40f33824f7b6c34e1d479bb326",
+    "cv_avg_in_supp_ratios.csv": "72a226c0da02ae3d679a46e26bde973eedf10848c5a1103f9b1b13de0f8e8013",
+    "gm_best_params.csv": "beec10b189561f53b639907f4c006765e2bd44a08303283be14e669dc5de3e95",
+    "kde_best_params.csv": "fadcf5174645d7e2d746c77f487b6ff6d32581cbb3df731e7e10c310b158afef",
+    "lc_best_params.csv": "eec0f72cffbf6522c2de91e227b6828dc88fa2e5d7ed053d1a1dff2fb343c2b3",
+    "nlc_best_params.csv": "8a28ff71148276045b7ad020a2851f6e822894064d5cf1493c447e89be856a6e",
+    "parameter_grid.json": "7cd5e1b5634544db97482a101fa8d197d034c419753516c6224b5f6fbfd0f43f",
+    "test_in_supp_ratio.csv": "21a4c354c1cb2aa61a614e55971284e1db3c0161705ead444cdb949a4b92d8a3",
+    "test_scores.csv": "757ef459b22247c4261ef2781ee94b6d8ef1476ea2d78ae1b67173b9d79fe72b",
+    "tv_best_params.csv": "5f6007350536be57985cb9aefabeae2cc4bbe7dde990dc3826db9d852683be28"
+  },
+  "source_column": "pl_radj",
+  "started_at": "2026-12-16T05:41:28.283789Z",
+  "test_ratio": 0.2,
+  "transform": "log10",
+  "variable": "radius"
+}
