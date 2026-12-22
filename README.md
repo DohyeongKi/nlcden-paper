@@ -2,7 +2,7 @@
 
 This repository contains the code and data needed to reproduce the two
 numerical studies in the paper
-[*Nearly Log-Concave Density Estimation*](https://arxiv.org/abs/2612.34126): a
+[Nearly Log-Concave Density Estimation](https://arxiv.org/abs/2612.34126): a
 shifted-lognormal-mixture simulation study and an exoplanet-radius
 application.
 
